@@ -28,7 +28,7 @@ func main() {
 	var flag bool
 	fmt.Printf("%q %d %v %v\n", emptySku, zeroQty, zeroPrice, flag)
 
-	//Reassignment uses = (not :=)
+	// Reassignment uses = (not :=)
 	quantity = 10
 
 	// Explicit type conversion

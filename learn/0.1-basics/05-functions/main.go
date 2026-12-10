@@ -22,7 +22,7 @@ func splitStock(total, stores int) (int, int) {
 	return perStore, left
 }
 
-// Named result start with zero values and returned by a bare return
+// Named results start with zero values and are returned by a bare return
 func stockStatus(quantity int) (label string, ok bool) {
 	if quantity < 0 {
 		return // label = "", ok = false

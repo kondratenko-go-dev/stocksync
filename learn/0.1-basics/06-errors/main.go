@@ -13,7 +13,7 @@ func checkQuantity(quantity int) error {
 	return nil
 }
 
-// The common Go pattern:(result, error)
+// The common Go pattern: (result, error)
 func perStore(total, stores int) (int, error) {
 	if stores <= 0 {
 		return 0, fmt.Errorf("invalid number of stores: %d", stores)
@@ -23,7 +23,7 @@ func perStore(total, stores int) (int, error) {
 
 func restock(current, target int) (int, error) {
 	if err := checkQuantity(current); err != nil {
-		// Add context and warp the original error with %w
+		// Add context and wrap the original error with %w
 		return 0, fmt.Errorf("restock: %w", err)
 	}
 	if target < current {
