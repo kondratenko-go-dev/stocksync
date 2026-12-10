@@ -1,4 +1,5 @@
 # Binaries
+# Build into bin/: go build -o bin/ ./learn/0.1-basics/08-parse-line
 *.exe
 *.out
 /bin/
